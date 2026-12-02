@@ -1,1 +1,1 @@
-![flxr](https://github.com/77hoodie/hoodie/blob/main/assets/newgen.gif)
+![flxr](https://github.com/77hoodie/hoodie/blob/main/assets/freesumo.gif)
